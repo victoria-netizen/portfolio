@@ -1,0 +1,35 @@
+body {
+    background-color: #f7f7f7;
+    font-family: Arial, sans-serif;
+    background-image: url("website\ _background_2.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    border: 0 2px 2px 0 solid #e4e4e4;
+    box-shadow: #939393 1px 1px 3px;
+    border-radius: 10px;
+    gap: 30px;
+    padding: 20px;
+}
+nav a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 16px;
+}
+nav a:hover {
+    color: #49d049;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    color: white;
+    margin-top: auto;
+}

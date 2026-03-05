@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
+    <style>
+        body {
+            background-color: #f7f7f7;
+            font-family: Arial, sans-serif;
+            background-image: url("/backgrounds/website\ _background_2.jpg");
+            background-size: cover;
+            background-position: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+    
+        nav {
+            display: flex;
+            justify-content: flex-end;
+            border: 0 2px 2px 0 solid #e4e4e4;
+            box-shadow: #939393 1px 1px 3px;
+            border-radius: 10px;
+            gap: 30px;
+            padding: 20px;
+        }
+        nav a {
+            text-decoration: none;
+            color: #ffffff;
+            font-weight: bold;
+            font-size: 16px;
+        }
+        nav a:hover {
+            color: #49d049;
+        }
+    
+        .main {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 50px;
+            margin-top: 50px;
+            color: white;
+            gap: 40px;
+        }
+    
+        .left {
+            display: flex;
+            flex-direction: row-reverse;
+            flex: 1;
+        }
+        .left img {
+            border-radius: 50%;
+            width: 100%;
+            max-width: 250px;
+            height: auto;
+            margin-top: 20px;
+        }
+        .left h1 {
+            font-size: 60px;
+            line-height: 1.5;
+            font-family: "Pacifico", cursive;
+        }
+    
+        .right {
+            flex: 1;
+            background-color: rgba(0,0,0,0.5); 
+            padding: 30px;
+            border-radius: 15px;
+        }
+        .right p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+    
+        span.color {
+            color:#49d049; 
+            font-weight: bold;
+        }
+    
+        .btn  {
+            background-color: #49d049;
+            border: none;
+            padding: 12px 24px;
+            cursor: pointer;
+            border-radius: 10px;
+            transition: 0.3s ease;
+        }
+        .btn a {
+            text-decoration: none;
+            color: rgb(0, 0, 0);
+            font-size: 16px;
+            font-family: Arial, sans-serif;
+        }
+        .btn:hover {
+            background-color: #379a37;
+        }
+    
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: white;
+            margin-top: auto;
+        }
+        .avatar-shape {
+           float: right;
+           width: 150px;
+           height: 150px;
+           border-radius: 50%;
+           shape-outside: circle(); 
+           margin: 0 20px 20px 0;
+}
+    </style>
+    
+</head>
+<body>
+    <div class="wrapper">
+        <nav class="navbar">
+            
+            <a href="2.about.html">About</a>
+            <a href="3.works.html">Works</a>
+            <a href="4.contact.html">Contact</a>
+        </nav>
+
+        <div class="main">
+           
+            <div class="left">
+                <h1>You're <br> Welcome !</h1>
+                <img src="avatar.png" alt="" class="avatar-shape">
+            </div>
+
+            
+            <div class="right">
+                <p><span class="color">Web Design Student | Graphic Design Enthusiast</span> passionate about creating clean, modern and user-friendly digital experiences.</p>
+                <p>With a strong foundation in design principles and a keen eye for detail, I strive to bring innovative ideas to life through compelling visuals and intuitive interfaces.</p>
+                <button class="btn"><a href="2.about.html"> Read more </a></button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 My Website. All rights reserved.</p>
+    </footer>
+
+    <script>
+
+    </script>
+</body>
+</html>

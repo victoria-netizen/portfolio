@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            color: white;
+            background-image: url("/backgrounds/readibility_background.jpg");
+        }
+        main {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            padding: 50px;
+        }
+        .content h1 {
+            font-size: 48px;
+            font-family: "Pacifico", cursive;
+        }
+        .content p {
+            font-size: 20px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        .content span {
+            color: #49d049;
+            font-style: italic;
+            font-weight: 600;
+        }
+        .image-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+           
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="1.homepage.html">Home</a>
+        <a href="2.about.html">About</a>
+        <a href="3.works.html">Works</a>
+        <a href="4.contact.html">Contact</a>
+    </nav>
+
+    <main class="main">
+    <div class="content">
+        <h1>About Me</h1>
+        <p>My name is <span>Victoria</span>, I am <span>19 years old</span>, and my professional journey began
+           in <span>November 2024</span> when I enrolled at <span>Link Academy</span>. I started with <span>UI/UX design</span>, where I explored visual 
+            composition, typography, and color psychology, learning how to build intuitive and 
+            appealing interfaces. Working with <span>Adobe Photoshop</span> and <span>Adobe Illustrator</span> allowed me 
+            to turn ideas into prototypes and graphic elements that reflect both aesthetics and 
+            functionality.</p>
+            <p>In addition to design, I focused on the technical side through the <span>Web Development</span> 
+                program, where I gained knowledge in <span>HTML, CSS, and JavaScript</span>, understanding how 
+                the visual part connects with the functional side of a website. I learned to create 
+                responsive, logically structured web pages and to implement features that enhance the 
+                user experience. This combination of design and programming has helped me approach projects 
+                from an integrated perspective, where aesthetics and performance complement each other.</p>
+            <p>Throughout my training at Link Academy, I worked on practical projects that strengthened my 
+                confidence and clearly showed how theoretical knowledge can be transformed into real, 
+                applicable solutions.</p>    
+                <div class="flex gap-4 mt-4"> <a href="#portfolio" class="px-6 py-3 bg-indigo-500 text-white font-semibold rounded-2xl shadow hover:bg-indigo-600 transition">View My Works</a> <a href="#contact" class="px-6 py-3 bg-gray-200 text-gray-800 font-semibold rounded-2xl shadow hover:bg-gray-300 transition">Get in Touch</a> </div>    
+    </div>
+    <div class="image-container">
+        <img src="personal_photo_2.jpg" alt="Profile Picture" style="border-radius: 50%;" >
+    </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 My Website. All rights reserved.</p>
+    </footer>
+
+
+</body>
+</html>
